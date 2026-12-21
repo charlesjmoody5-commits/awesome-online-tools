@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free pizza calculators for party size, dough in grams, size comparison, pan pizza, calories and delivery tip. No sign-up required.",
+    "featured": false,
+    "name": "PizzaCalculator.online",
+    "pricing": "Free",
+    "url": "https://pizzacalculator.online/"
   }
 ]
